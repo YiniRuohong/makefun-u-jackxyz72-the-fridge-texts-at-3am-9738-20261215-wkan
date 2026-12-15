@@ -1,0 +1,15 @@
+{
+  "name": "makefun-u-jackxyz72-the-fridge-texts-at-3am-9738-20261215-wkan",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The 3am text a fridge would send its owner.",
+  "main": "main.ts",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}
